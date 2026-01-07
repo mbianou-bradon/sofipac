@@ -1,21 +1,20 @@
-
 import React from 'react';
 
 export const TimelineSection: React.FC = () => {
   const timelineEvents = [
     {
-      year: '2016',
+      year: '2014',
       title: 'Fondation',
       description: 'Création de SOFIPAC à Douala avec une vision claire : devenir le distributeur de référence en fournitures industrielles en Afrique centrale.',
       icon: 'ri-building-line',
-      image: 'https://readdy.ai/api/search-image?query=modern%20industrial%20building%20foundation%20ceremony%20african%20entrepreneurs%20business%20establishment%20industrial%20facility%20construction%20professional%20environment&width=400&height=300&seq=timeline-2016&orientation=landscape'
+      image: 'https://readdy.ai/api/search-image?query=modern%20industrial%20building%20foundation%20ceremony%20african%20entrepreneurs%20business%20establishment%20industrial%20facility%20construction%20professional%20environment&width=400&height=300&seq=timeline-2014&orientation=landscape'
     },
     {
-      year: '2018',
+      year: '2016',
       title: 'Expansion Régionale',
       description: 'Ouverture de notre second site à Garoua pour mieux servir le nord du Cameroun et les pays limitrophes.',
       icon: 'ri-map-pin-line',
-      image: 'https://readdy.ai/api/search-image?query=industrial%20facility%20expansion%20new%20warehouse%20opening%20regional%20development%20african%20industrial%20complex%20modern%20logistics%20center&width=400&height=300&seq=timeline-2018&orientation=landscape'
+      image: 'https://readdy.ai/api/search-image?query=industrial%20facility%20expansion%20new%20warehouse%20opening%20regional%20development%20african%20industrial%20complex%20modern%20logistics%20center&width=400&height=300&seq=timeline-2016&orientation=landscape'
     },
     {
       year: '2020',

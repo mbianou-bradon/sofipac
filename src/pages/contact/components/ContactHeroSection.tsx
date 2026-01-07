@@ -39,7 +39,7 @@ export const ContactHeroSection: React.FC = () => {
               </div>
               <div className="text-left">
                 <p className="font-semibold">Appelez-nous</p>
-                <p className="text-white/80">+237 6XX XX XX XX</p>
+                <p className="text-white/80">+237 684 09 22 77</p>
               </div>
             </div>
             
@@ -49,7 +49,7 @@ export const ContactHeroSection: React.FC = () => {
               </div>
               <div className="text-left">
                 <p className="font-semibold">Écrivez-nous</p>
-                <p className="text-white/80">contact@sofipac.cm</p>
+                <p className="text-white/80">info@sofipacsarl.com</p>
               </div>
             </div>
           </div>

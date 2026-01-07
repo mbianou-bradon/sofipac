@@ -1,246 +1,139 @@
-
 import React, { useState } from 'react';
 
 const ProjectsSection = () => {
-  const [activeCategory, setActiveCategory] = useState('automatisme');
+  const [activeCategory, setActiveCategory] = useState('electricite');
 
   const categories = [
-    { id: 'automatisme', name: 'Automatisme Industriel', icon: 'ri-settings-3-line', color: 'orange' },
-    { id: 'electricite', name: 'Électricité Industrielle', icon: 'ri-flashlight-line', color: 'yellow' },
-    { id: 'hydraulique', name: 'Hydraulique', icon: 'ri-drop-line', color: 'blue' },
-    { id: 'pneumatique', name: 'Pneumatique', icon: 'ri-air-balloon-line', color: 'green' },
-    { id: 'instrumentation', name: 'Instrumentation', icon: 'ri-radar-line', color: 'purple' }
+    { id: 'electricite', name: 'Électricité Industrielle', icon: 'ri-flashlight-line', color: 'orange' },
+    { id: 'automatisme', name: 'Automatisme & Contrôle', icon: 'ri-settings-3-line', color: 'yellow' },
+    { id: 'maintenance', name: 'Maintenance Industrielle', icon: 'ri-tools-line', color: 'green' }
   ];
 
   const projects = {
-    automatisme: [
-      {
-        title: 'Automatisation OLAM',
-        client: 'OLAM International',
-        image: 'https://readdy.ai/api/search-image?query=Modern%20industrial%20automation%20system%20with%20Siemens%20PLC%20controllers%20and%20HMI%20displays%20in%20food%20processing%20facility%2C%20advanced%20control%20panels%20with%20touchscreens%2C%20professional%20industrial%20automation%20installation&width=400&height=250&seq=olam-automation&orientation=landscape',
-        description: 'Modernisation complète du système d\'automatisation avec automate Siemens S7-1500, interfaces HMI et réseau de capteurs intelligents.',
-        technologies: ['Siemens S7-1500', 'WinCC Advanced', 'Profinet', 'Capteurs IO-Link'],
-        results: '+40% productivité, -25% temps d\'arrêt, ROI en 18 mois',
-        duration: '8 mois',
-        budget: '€180,000'
-      },
-      {
-        title: 'Pilotage Cuves Guinness',
-        client: 'Guinness Cameroun',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20brewing%20tanks%20control%20system%20with%20automated%20valves%20and%20sensors%2C%20modern%20brewery%20automation%20with%20stainless%20steel%20vessels%2C%20professional%20beverage%20production%20facility%20automation&width=400&height=250&seq=guinness-tanks&orientation=landscape',
-        description: 'Système de pilotage automatisé des cuves de brassage avec contrôle température, pression et flux.',
-        technologies: ['Schneider M580', 'Vijeo Citect', 'Modbus TCP', 'Vannes motorisées'],
-        results: 'Qualité constante, -30% pertes, traçabilité complète',
-        duration: '6 mois',
-        budget: '€120,000'
-      },
-      {
-        title: 'Automatisation Convoyeurs CIMAF',
-        client: 'CIMAF',
-        image: 'https://readdy.ai/api/search-image?query=Automated%20conveyor%20belt%20system%20in%20cement%20manufacturing%20plant%2C%20industrial%20material%20handling%20automation%20with%20sensors%20and%20control%20systems%2C%20modern%20cement%20factory%20automation&width=400&height=250&seq=cimaf-conveyors&orientation=landscape',
-        description: 'Automatisation complète du système de convoyage avec gestion des flux et traçabilité des matières.',
-        technologies: ['Allen-Bradley ControlLogix', 'FactoryTalk View', 'Ethernet/IP', 'Encodeurs rotatifs'],
-        results: '+50% débit, -35% maintenance, sécurité renforcée',
-        duration: '10 mois',
-        budget: '€250,000'
-      },
-      {
-        title: 'Régulation Automatisée Biopharma',
-        client: 'Biopharma Industries',
-        image: 'https://readdy.ai/api/search-image?query=Pharmaceutical%20automated%20control%20system%20with%20clean%20room%20environment%2C%20sterile%20manufacturing%20process%20automation%2C%20medical%20industry%20automation%20with%20validation%20systems&width=400&height=250&seq=biopharma-regulation&orientation=landscape',
-        description: 'Système de régulation automatisée pour production pharmaceutique avec validation FDA.',
-        technologies: ['Rockwell PlantPAx', 'DeltaV DCS', 'Foundation Fieldbus', 'Validation 21 CFR Part 11'],
-        results: 'Conformité FDA, -20% rebuts, documentation automatique',
-        duration: '12 mois',
-        budget: '€320,000'
-      },
-      {
-        title: 'Automatisation Pompage Solaire',
-        client: 'Énergie Solaire Cameroun',
-        image: 'https://readdy.ai/api/search-image?query=Solar%20powered%20water%20pumping%20system%20automation%20with%20control%20panels%20and%20monitoring%20displays%2C%20renewable%20energy%20pumping%20station%20with%20automated%20controls%2C%20modern%20solar%20pump%20automation&width=400&height=250&seq=solar-pumping&orientation=landscape',
-        description: 'Station de pompage solaire automatisée avec optimisation énergétique et télésurveillance.',
-        technologies: ['Schneider EcoStruxure', 'Onduleurs solaires', 'Télémétrie GSM', 'Variateurs ATV'],
-        results: '-60% coûts énergie, autonomie complète, maintenance prédictive',
-        duration: '4 mois',
-        budget: '€95,000'
-      }
-    ],
     electricite: [
       {
-        title: 'Armoires Électriques OLAM',
-        client: 'OLAM International',
-        image: 'https://readdy.ai/api/search-image?query=Professional%20electrical%20control%20panels%20and%20switchgear%20installation%20in%20industrial%20facility%2C%20modern%20electrical%20cabinets%20with%20circuit%20breakers%20and%20contactors%2C%20industrial%20electrical%20distribution%20system&width=400&height=250&seq=olam-electrical&orientation=landscape',
-        description: 'Conception et installation d\'armoires électriques BT/MT avec protection différentielle et supervision.',
-        technologies: ['Schneider Prisma Plus', 'Disjoncteurs Masterpact', 'Protection Sepam', 'Supervision PowerSCADA'],
-        results: 'Sécurité maximale, -40% temps intervention, conformité NFC',
-        duration: '6 mois',
-        budget: '€140,000'
-      },
-      {
-        title: 'Tableaux Électriques Boissons du Cameroun',
+        title: 'Fosse De Relevation TOD SVT Devis',
         client: 'Boissons du Cameroun',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20electrical%20distribution%20panels%20in%20beverage%20manufacturing%20plant%2C%20modern%20electrical%20switchboards%20with%20digital%20meters%20and%20protection%20relays%2C%20professional%20electrical%20installation&width=400&height=250&seq=boissons-electrical&orientation=landscape',
-        description: 'Rénovation complète des tableaux électriques avec mise aux normes et digitalisation.',
-        technologies: ['ABB MNS', 'Relais REF615', 'Comptage ION7650', 'Communication IEC 61850'],
-        results: '+99.5% disponibilité, -50% pertes réseau, monitoring temps réel',
-        duration: '8 mois',
-        budget: '€200,000'
+        image: 'https://readdy.ai/api/search-image?query=Industrial%20wastewater%20pumping%20station%20electrical%20installation%20with%20control%20panels%20and%20motor%20starters%20in%20beverage%20manufacturing%20facility%2C%20modern%20electrical%20pump%20control%20system%20with%20automation%2C%20professional%20industrial%20electrical%20engineering%20project%20in%20African%20factory&width=400&height=250&seq=tod-svt-pumping&orientation=landscape',
+        description: 'Installation électrique complète d\'une fosse de relevage avec système de pompage automatisé, tableaux de commande et protection électrique pour la gestion des eaux usées industrielles.',
+        technologies: ['Tableaux électriques BT', 'Démarreurs moteurs', 'Protection IP65', 'Automatisme pompage', 'Câblage industriel'],
+        results: 'Système fiable, gestion automatique des niveaux, sécurité renforcée',
+        duration: '6 semaines',
+        budget: '4,498,888 XAF'
       },
       {
-        title: 'Réseaux Électriques Azur S.A.',
-        client: 'Azur S.A.',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20electrical%20network%20infrastructure%20with%20transformers%20and%20distribution%20lines%2C%20modern%20electrical%20substation%20with%20protection%20systems%2C%20professional%20power%20distribution%20facility&width=400&height=250&seq=azur-network&orientation=landscape',
-        description: 'Extension et modernisation du réseau électrique industriel avec poste MT/BT.',
-        technologies: ['Transformateur 630 kVA', 'Cellules RM6', 'Compensation réactive', 'Analyse réseau'],
-        results: 'Puissance doublée, facteur puissance optimisé, coûts -25%',
-        duration: '5 mois',
-        budget: '€180,000'
-      },
-      {
-        title: 'Installations Industrielles Multi-Sites',
-        client: 'Divers Clients Industriels',
-        image: 'https://readdy.ai/api/search-image?query=Multiple%20industrial%20electrical%20installations%20across%20different%20manufacturing%20facilities%2C%20modern%20electrical%20infrastructure%20projects%2C%20professional%20electrical%20engineering%20solutions&width=400&height=250&seq=multi-sites-electrical&orientation=landscape',
-        description: 'Projets d\'installation électrique sur sites industriels variés avec contraintes spécifiques.',
-        technologies: ['Solutions multi-marques', 'Adaptation terrain', 'Normes internationales', 'Maintenance préventive'],
-        results: 'Projets livrés dans les délais, conformité totale, satisfaction client',
-        duration: 'Variable',
-        budget: '€50k - €300k'
-      }
-    ],
-    hydraulique: [
-      {
-        title: 'Modernisation Hydraulique Fermencam',
-        client: 'Fermencam',
-        image: 'https://readdy.ai/api/search-image?query=Modern%20hydraulic%20system%20upgrade%20in%20food%20processing%20facility%20with%20pumps%20valves%20and%20control%20systems%2C%20industrial%20hydraulic%20modernization%20project%2C%20professional%20hydraulic%20equipment%20installation&width=400&height=250&seq=fermencam-hydraulic&orientation=landscape',
-        description: 'Modernisation complète du système hydraulique avec pompes haute efficacité et automatisation.',
-        technologies: ['Pompes Grundfos', 'Variateurs de vitesse', 'Filtration automatique', 'Supervision hydraulique'],
-        results: '-40% consommation énergie, +60% fiabilité, maintenance réduite',
-        duration: '7 mois',
-        budget: '€160,000'
-      },
-      {
-        title: 'Surveillance Hydraulique Movis',
-        client: 'Movis Technologies',
-        image: 'https://readdy.ai/api/search-image?query=Hydraulic%20monitoring%20and%20control%20system%20with%20pressure%20sensors%20and%20flow%20meters%2C%20advanced%20hydraulic%20surveillance%20technology%2C%20modern%20industrial%20hydraulic%20monitoring%20station&width=400&height=250&seq=movis-monitoring&orientation=landscape',
-        description: 'Système de surveillance hydraulique intelligent avec capteurs IoT et alertes prédictives.',
-        technologies: ['Capteurs pression/débit', 'IoT LoRaWAN', 'Analytics prédictif', 'Dashboard temps réel'],
-        results: 'Prévention pannes, optimisation performance, coûts -30%',
-        duration: '4 mois',
-        budget: '€80,000'
-      },
-      {
-        title: 'Systèmes Hydrauliques Socomar',
-        client: 'Socomar',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20hydraulic%20systems%20installation%20with%20cylinders%20and%20hydraulic%20power%20units%2C%20modern%20hydraulic%20machinery%20in%20manufacturing%20environment%2C%20professional%20hydraulic%20engineering%20project&width=400&height=250&seq=socomar-hydraulic&orientation=landscape',
-        description: 'Installation de systèmes hydrauliques haute pression pour équipements de production.',
-        technologies: ['Groupes hydrauliques Parker', 'Vérins haute pression', 'Filtration 3µm', 'Refroidissement adaptatif'],
-        results: 'Précision accrue, cycles optimisés, productivité +25%',
-        duration: '6 mois',
-        budget: '€120,000'
-      },
-      {
-        title: 'Pompage Hydraulique Solaire',
-        client: 'Solutions Énergétiques',
-        image: 'https://readdy.ai/api/search-image?query=Solar%20powered%20hydraulic%20pumping%20system%20in%20rural%20setting%20with%20renewable%20energy%20integration%2C%20sustainable%20hydraulic%20pumping%20solution%20with%20solar%20panels%2C%20eco-friendly%20water%20pumping%20technology&width=400&height=250&seq=solar-hydraulic&orientation=landscape',
-        description: 'Station de pompage hydraulique alimentée par énergie solaire avec stockage intelligent.',
-        technologies: ['Pompes solaires Lorentz', 'Batteries lithium', 'Régulateurs MPPT', 'Télémétrie satellite'],
-        results: 'Autonomie énergétique, coûts exploitation -80%, impact environnemental minimal',
-        duration: '3 mois',
-        budget: '€70,000'
-      }
-    ],
-    pneumatique: [
-      {
-        title: 'Optimisation Pneumatique Boissons du Cameroun',
-        client: 'Boissons du Cameroun',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20pneumatic%20system%20optimization%20in%20beverage%20production%20line%20with%20air%20cylinders%20and%20control%20valves%2C%20modern%20pneumatic%20automation%20in%20bottling%20plant%2C%20professional%20pneumatic%20engineering&width=400&height=250&seq=boissons-pneumatic&orientation=landscape',
-        description: 'Optimisation du réseau pneumatique avec récupération d\'énergie et maintenance prédictive.',
-        technologies: ['Compresseurs Atlas Copco', 'Sécheurs régénération', 'Détection fuites ultrason', 'Récupération chaleur'],
-        results: '-35% consommation air, qualité air améliorée, ROI 24 mois',
-        duration: '5 mois',
-        budget: '€110,000'
-      },
-      {
-        title: 'Presses Pneumatiques PlasticaM',
-        client: 'PlasticaM Industries',
-        image: 'https://readdy.ai/api/search-image?query=Pneumatic%20press%20systems%20in%20plastic%20manufacturing%20facility%20with%20automated%20cylinders%20and%20control%20systems%2C%20modern%20pneumatic%20machinery%20for%20plastic%20forming%2C%20industrial%20pneumatic%20press%20installation&width=400&height=250&seq=plasticam-press&orientation=landscape',
-        description: 'Installation de presses pneumatiques haute précision pour moulage plastique.',
-        technologies: ['Vérins Festo DSBC', 'Régulateurs proportionnels', 'Capteurs position', 'Séquenceurs pneumatiques'],
-        results: 'Précision µm, cycles rapides, qualité constante',
-        duration: '4 mois',
-        budget: '€90,000'
-      },
-      {
-        title: 'Réseau Pneumatique Socomar',
-        client: 'Socomar',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20pneumatic%20distribution%20network%20with%20compressed%20air%20piping%20and%20control%20stations%2C%20modern%20pneumatic%20infrastructure%20in%20manufacturing%20plant%2C%20professional%20pneumatic%20installation&width=400&height=250&seq=socomar-pneumatic&orientation=landscape',
-        description: 'Déploiement d\'un réseau pneumatique centralisé avec distribution modulaire.',
-        technologies: ['Réseau aluminium Transair', 'Stations FRL SMC', 'Monitoring pression', 'Purges automatiques'],
-        results: 'Distribution optimale, maintenance simplifiée, flexibilité maximale',
-        duration: '6 mois',
-        budget: '€85,000'
-      },
-      {
-        title: 'Sécurité & Régulation BYF',
-        client: 'BYF Engineering',
-        image: 'https://readdy.ai/api/search-image?query=Pneumatic%20safety%20and%20regulation%20systems%20with%20pressure%20relief%20valves%20and%20safety%20controls%2C%20industrial%20pneumatic%20safety%20equipment%20installation%2C%20professional%20pneumatic%20safety%20engineering&width=400&height=250&seq=byf-safety&orientation=landscape',
-        description: 'Système de sécurité pneumatique avec régulation pression et arrêts d\'urgence.',
-        technologies: ['Soupapes sécurité Spirax', 'Régulateurs Norgren', 'Arrêts urgence pilotés', 'Surveillance continue'],
-        results: 'Sécurité renforcée, conformité CE, incidents zéro',
-        duration: '3 mois',
-        budget: '€60,000'
-      }
-    ],
-    instrumentation: [
-      {
-        title: 'Contrôle Qualité Chococam',
-        client: 'Chococam',
-        image: 'https://readdy.ai/api/search-image?query=Food%20quality%20control%20instrumentation%20system%20in%20chocolate%20manufacturing%20with%20sensors%20and%20analyzers%2C%20modern%20food%20safety%20monitoring%20equipment%2C%20professional%20food%20industry%20instrumentation&width=400&height=250&seq=chococam-quality&orientation=landscape',
-        description: 'Système de contrôle qualité automatisé avec analyses en ligne et traçabilité complète.',
-        technologies: ['Analyseurs NIR Buchi', 'Capteurs pH/conductivité', 'Chromatographie HPLC', 'LIMS integration'],
-        results: 'Qualité garantie, traçabilité 100%, conformité HACCP',
-        duration: '8 mois',
-        budget: '€200,000'
-      },
-      {
-        title: 'Instrumentation Cuves Guinness',
+        title: 'Optimisation de l\'Éclairage Zone Caustique',
         client: 'Guinness Cameroun',
-        image: 'https://readdy.ai/api/search-image?query=Advanced%20instrumentation%20system%20for%20brewery%20fermentation%20tanks%20with%20temperature%20and%20pressure%20sensors%2C%20modern%20brewing%20process%20monitoring%2C%20professional%20beverage%20industry%20instrumentation&width=400&height=250&seq=guinness-instrumentation&orientation=landscape',
-        description: 'Instrumentation avancée des cuves avec mesure multi-paramètres et contrôle process.',
-        technologies: ['Sondes Pt100 Endress', 'Transmetteurs pression Rosemount', 'Débitmètres Coriolis', 'Système DCS'],
-        results: 'Précision maximale, répétabilité process, qualité constante',
-        duration: '6 mois',
-        budget: '€150,000'
+        image: 'https://readdy.ai/api/search-image?query=Industrial%20LED%20lighting%20upgrade%20in%20chemical%20processing%20area%20with%20explosion-proof%20fixtures%2C%20modern%20industrial%20lighting%20system%20in%20caustic%20solution%20treatment%20zone%2C%20professional%20electrical%20lighting%20installation%20in%20brewery%20facility&width=400&height=250&seq=guinness-lighting-caustic&orientation=landscape',
+        description: 'Optimisation complète du système d\'éclairage dans la zone de traitement des solutions caustiques avec luminaires industriels adaptés aux environnements corrosifs et normes de sécurité renforcées.',
+        technologies: ['Luminaires LED industriels', 'Protection ATEX', 'Éclairage anti-corrosion', 'Détection présence', 'Conformité NFC'],
+        results: 'Visibilité optimale, sécurité accrue, économie énergie -60%',
+        duration: '4 semaines',
+        budget: '1,850,000 XAF'
       },
       {
-        title: 'Mesure Process Olam',
-        client: 'OLAM International',
-        image: 'https://readdy.ai/api/search-image?query=Industrial%20process%20measurement%20instrumentation%20with%20flow%20meters%20and%20level%20sensors%20in%20food%20processing%20facility%2C%20modern%20process%20control%20instruments%2C%20professional%20industrial%20measurement%20systems&width=400&height=250&seq=olam-measurement&orientation=landscape',
-        description: 'Système de mesure process avec instrumentation haute précision et acquisition données.',
-        technologies: ['Débitmètres Krohne', 'Niveau radar Vega', 'Analyseurs Yokogawa', 'Historian OSIsoft'],
-        results: 'Mesures fiables, optimisation process, efficacité +20%',
-        duration: '7 mois',
-        budget: '€180,000'
+        title: 'Assainissement Zone Dissolution Sucre',
+        client: 'SodeCoton',
+        image: 'https://readdy.ai/api/search-image?query=Industrial%20electrical%20sanitation%20system%20in%20sugar%20dissolution%20area%20with%20stainless%20steel%20equipment%20and%20electrical%20installations%2C%20modern%20food%20processing%20electrical%20infrastructure%2C%20professional%20electrical%20engineering%20in%20African%20industrial%20facility&width=400&height=250&seq=sodecoton-sugar-zone&orientation=landscape',
+        description: 'Projet d\'assainissement électrique de la zone de dissolution du sucre incluant mise aux normes, protection électrique et installation de nouveaux équipements conformes aux standards alimentaires.',
+        technologies: ['Mise aux normes NFC', 'Protection différentielle', 'Équipements IP67', 'Câblage alimentaire', 'Tableaux inox'],
+        results: 'Conformité totale, sécurité alimentaire, fiabilité système',
+        duration: '3 semaines',
+        budget: '939,000 XAF'
       },
       {
-        title: 'Calibration BYF',
-        client: 'BYF Engineering',
-        image: 'https://readdy.ai/api/search-image?query=Professional%20instrument%20calibration%20laboratory%20with%20precision%20calibrators%20and%20measurement%20standards%2C%20modern%20metrology%20equipment%20for%20industrial%20instrumentation%2C%20calibration%20service%20facility&width=400&height=250&seq=byf-calibration&orientation=landscape',
-        description: 'Centre de calibration avec équipements métrologie et traçabilité étalons nationaux.',
-        technologies: ['Calibrateurs Fluke', 'Étalons pression DH-Budenberg', 'Bains thermostatés Hart', 'Logiciel métrologie'],
-        results: 'Traçabilité assurée, conformité ISO 17025, précision maximale',
-        duration: '4 mois',
-        budget: '€120,000'
+        title: 'Alimentation Containers Frigorifiques',
+        client: 'SOCAVER',
+        image: 'https://readdy.ai/api/search-image?query=Electrical%20power%20distribution%20system%20for%20refrigerated%20shipping%20containers%20with%20industrial%20electrical%20panels%20and%20cable%20management%2C%20modern%20cold%20storage%20electrical%20infrastructure%2C%20professional%20electrical%20installation%20for%20refrigeration%20units%20in%20African%20port%20facility&width=400&height=250&seq=socaver-containers&orientation=landscape',
+        description: 'Installation du système d\'alimentation électrique et mise en marche de containers frigorifiques avec distribution électrique, protection et monitoring de la consommation énergétique.',
+        technologies: ['Distribution électrique BT', 'Comptage énergie', 'Protection thermique', 'Câblage containers', 'Supervision consommation'],
+        results: 'Alimentation stable, monitoring temps réel, optimisation coûts',
+        duration: '5 semaines',
+        budget: '2,445,341 XAF'
       },
       {
-        title: 'Capteurs Movis',
-        client: 'Movis Technologies',
-        image: 'https://readdy.ai/api/search-image?query=Modern%20industrial%20sensors%20and%20monitoring%20devices%20installation%20with%20wireless%20communication%2C%20IoT%20sensors%20for%20industrial%20monitoring%2C%20advanced%20sensor%20technology%20deployment&width=400&height=250&seq=movis-sensors&orientation=landscape',
-        description: 'Déploiement de réseau de capteurs IoT avec communication sans fil et analytics.',
-        technologies: ['Capteurs IoT LoRaWAN', 'Passerelles Kerlink', 'Plateforme ThingWorx', 'Analytics edge'],
-        results: 'Monitoring temps réel, maintenance prédictive, coûts -25%',
-        duration: '5 mois',
-        budget: '€100,000'
+        title: 'Installation Coffret Électrique Brassage',
+        client: 'Boissons du Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Industrial%20electrical%20control%20cabinet%20installation%20for%20brewing%20process%20with%20pre-wiring%20and%20automation%20components%2C%20modern%20brewery%20electrical%20panel%20with%20PLC%20and%20motor%20controls%2C%20professional%20electrical%20engineering%20in%20beverage%20production%20facility&width=400&height=250&seq=bdc-brewing-cabinet&orientation=landscape',
+        description: 'Installation et précâblage d\'un coffret électrique dédié au processus de brassage avec intégration des commandes moteurs, protection et interface de contrôle.',
+        technologies: ['Coffret électrique IP65', 'Précâblage industriel', 'Contacteurs moteurs', 'Protection process', 'Interface HMI'],
+        results: 'Installation rapide, câblage optimisé, maintenance facilitée',
+        duration: '7 semaines',
+        budget: '4,790,253 XAF'
+      },
+      {
+        title: 'Éclairage Zone Solution Caustique',
+        client: 'Guinness Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Specialized%20industrial%20lighting%20installation%20in%20caustic%20chemical%20zone%20with%20corrosion-resistant%20fixtures%20and%20safety%20lighting%2C%20modern%20LED%20lighting%20system%20in%20hazardous%20chemical%20area%2C%20professional%20electrical%20lighting%20engineering%20in%20brewery&width=400&height=250&seq=guinness-caustic-lighting&orientation=landscape',
+        description: 'Installation d\'un système d\'éclairage spécialisé pour la zone de solutions caustiques avec luminaires résistants à la corrosion et conformité aux normes de sécurité chimique.',
+        technologies: ['Luminaires anti-corrosion', 'LED haute efficacité', 'Protection chimique', 'Éclairage sécurité', 'Normes ATEX'],
+        results: 'Sécurité maximale, résistance corrosion, durabilité accrue',
+        duration: '3 semaines',
+        budget: '1,650,000 XAF'
+      },
+      {
+        title: 'Mise en Conformité Éclairage Ligne 9',
+        client: 'Boissons du Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Clean%20room%20lighting%20compliance%20upgrade%20in%20beverage%20bottling%20line%20with%20hygienic%20LED%20fixtures%2C%20modern%20food-grade%20lighting%20installation%20in%20packaging%20area%2C%20professional%20electrical%20compliance%20project%20in%20African%20bottling%20plant&width=400&height=250&seq=bdc-line9-lighting&orientation=landscape',
+        description: 'Mise en conformité complète du système d\'éclairage dans la zone propre de conditionnement ligne 9 selon les normes d\'hygiène alimentaire et d\'efficacité énergétique.',
+        technologies: ['Luminaires zone propre', 'LED alimentaire', 'Conformité HACCP', 'Éclairage uniforme', 'Économie énergie'],
+        results: 'Conformité HACCP, éclairage optimal, économie -55%',
+        duration: '4 semaines',
+        budget: '2,385,477 XAF'
+      },
+      {
+        title: 'Précâblage Coffret Relevage Koumassi',
+        client: 'Boissons du Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Pre-wired%20electrical%20control%20panel%20for%20wastewater%20pumping%20station%20in%20bottling%20facility%2C%20industrial%20electrical%20cabinet%20with%20motor%20starters%20and%20automation%2C%20professional%20electrical%20pre-wiring%20project%20in%20African%20beverage%20plant&width=400&height=250&seq=bdc-koumassi-pumping&orientation=landscape',
+        description: 'Précâblage complet du coffret de relevage des eaux usées de la fosse d\'empotage à Koumassi avec système de commande automatique et protection des équipements de pompage.',
+        technologies: ['Précâblage industriel', 'Coffret étanche IP65', 'Commande automatique', 'Protection moteurs', 'Sécurité électrique'],
+        results: 'Installation plug & play, mise en service rapide, fiabilité',
+        duration: '3 semaines',
+        budget: '1,580,000 XAF'
+      }
+    ],
+    automatisme: [
+      {
+        title: 'Fosse De Relevation TOD SVT Devis',
+        client: 'Boissons du Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Automated%20pumping%20station%20control%20system%20with%20level%20sensors%20and%20PLC%20automation%20in%20industrial%20wastewater%20facility%2C%20modern%20pump%20automation%20with%20SCADA%20monitoring%2C%20professional%20industrial%20automation%20project%20in%20African%20factory&width=400&height=250&seq=tod-automation&orientation=landscape',
+        description: 'Système d\'automatisation complet de la fosse de relevage avec capteurs de niveau, automate programmable et supervision pour une gestion optimale du pompage des eaux industrielles.',
+        technologies: ['Automate Schneider', 'Capteurs niveau', 'Supervision SCADA', 'Variateurs pompes', 'Télésurveillance'],
+        results: 'Gestion automatique, alertes temps réel, optimisation pompage',
+        duration: '6 semaines',
+        budget: '4,498,888 XAF'
+      },
+      {
+        title: 'Installation Coffret Électrique Brassage',
+        client: 'Boissons du Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Automated%20brewing%20control%20system%20with%20PLC%20and%20HMI%20interface%20in%20beverage%20production%2C%20modern%20brewery%20automation%20with%20temperature%20and%20flow%20control%2C%20professional%20process%20automation%20in%20African%20bottling%20facility&width=400&height=250&seq=brewing-automation&orientation=landscape',
+        description: 'Système d\'automatisation du processus de brassage avec contrôle température, pression et flux, intégrant automate et interface opérateur pour un pilotage précis.',
+        technologies: ['PLC Siemens', 'Interface HMI', 'Régulation process', 'Capteurs process', 'Traçabilité production'],
+        results: 'Qualité constante, traçabilité complète, productivité +30%',
+        duration: '7 semaines',
+        budget: '4,790,253 XAF'
+      }
+    ],
+    maintenance: [
+      {
+        title: 'Maintenance Pont Bascule',
+        client: 'CIMENCAM',
+        image: 'https://readdy.ai/api/search-image?query=Industrial%20weighbridge%20maintenance%20and%20calibration%20in%20cement%20manufacturing%20plant%20with%20electronic%20load%20cells%20and%20control%20systems%2C%20modern%20truck%20scale%20maintenance%20service%2C%20professional%20industrial%20weighing%20equipment%20maintenance%20in%20African%20cement%20factory&width=400&height=250&seq=cimencam-weighbridge&orientation=landscape',
+        description: 'Service de maintenance préventive et corrective du pont bascule industriel incluant calibration, vérification des capteurs de pesage et mise à jour du système électronique.',
+        technologies: ['Calibration métrologique', 'Capteurs pesage', 'Électronique embarquée', 'Diagnostic système', 'Conformité métrologie'],
+        results: 'Précision restaurée, conformité métrologique, fiabilité accrue',
+        duration: '2 semaines',
+        budget: '1,250,000 XAF'
+      },
+      {
+        title: 'Précâblage Coffret Relevage Koumassi',
+        client: 'Boissons du Cameroun',
+        image: 'https://readdy.ai/api/search-image?query=Industrial%20electrical%20maintenance%20and%20pre-wiring%20service%20for%20pumping%20control%20panel%2C%20professional%20electrical%20cabinet%20maintenance%20with%20testing%20equipment%2C%20maintenance%20engineering%20service%20in%20African%20beverage%20facility&width=400&height=250&seq=maintenance-koumassi&orientation=landscape',
+        description: 'Service de précâblage et maintenance du coffret de relevage avec vérification complète des connexions, test des protections et optimisation du système de commande.',
+        technologies: ['Maintenance préventive', 'Test électrique', 'Vérification connexions', 'Optimisation câblage', 'Documentation technique'],
+        results: 'Fiabilité maximale, maintenance facilitée, durée de vie prolongée',
+        duration: '3 semaines',
+        budget: '1,580,000 XAF'
       }
     ]
   };
@@ -249,9 +142,7 @@ const ProjectsSection = () => {
     const colors = {
       orange: 'bg-orange-500 text-white border-orange-500',
       yellow: 'bg-yellow-500 text-white border-yellow-500',
-      blue: 'bg-teal-500 text-white border-teal-500',
-      green: 'bg-green-500 text-white border-green-500',
-      purple: 'bg-purple-500 text-white border-purple-500'
+      green: 'bg-green-500 text-white border-green-500'
     };
     return colors[color as keyof typeof colors] || colors.orange;
   };
@@ -260,9 +151,7 @@ const ProjectsSection = () => {
     const colors = {
       orange: 'bg-orange-50 text-orange-600 border-orange-200 hover:bg-orange-100',
       yellow: 'bg-yellow-50 text-yellow-600 border-yellow-200 hover:bg-yellow-100',
-      blue: 'bg-teal-50 text-teal-600 border-teal-200 hover:bg-teal-100',
-      green: 'bg-green-50 text-green-600 border-green-200 hover:bg-green-100',
-      purple: 'bg-purple-50 text-purple-600 border-purple-200 hover:bg-purple-100'
+      green: 'bg-green-50 text-green-600 border-green-200 hover:bg-green-100'
     };
     return colors[color as keyof typeof colors] || colors.orange;
   };
@@ -272,11 +161,11 @@ const ProjectsSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-black text-gray-900 mb-6">
-            Nos <span className="text-orange-500">Projets</span> par Expertise
+            Nos <span className="text-orange-500">Projets</span> Réalisés
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-12">
-            Découvrez nos réalisations techniques classées par domaine d'expertise. 
-            Chaque projet démontre notre savoir-faire et notre engagement qualité.
+            Découvrez nos réalisations concrètes pour les plus grandes entreprises industrielles du Cameroun. 
+            Chaque projet démontre notre expertise technique et notre engagement qualité.
           </p>
 
           {/* Onglets de catégories */}

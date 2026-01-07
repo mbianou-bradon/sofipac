@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 export const FeaturedProductsSection: React.FC = () => {
   const featuredProducts = [
     {
+      id: 'schneider-m221',
       name: 'Automate Schneider M221',
       category: 'Automatisme',
       description: 'Automate programmable compact pour applications industrielles moyennes',
@@ -12,6 +13,7 @@ export const FeaturedProductsSection: React.FC = () => {
       price: 'Sur devis'
     },
     {
+      id: 'wika-p30',
       name: 'Capteur WIKA P-30',
       category: 'Instrumentation',
       description: 'Transmetteur de pression haute précision pour applications industrielles',
@@ -20,6 +22,7 @@ export const FeaturedProductsSection: React.FC = () => {
       price: 'Sur devis'
     },
     {
+      id: 'grundfos-cr',
       name: 'Pompe Grundfos CR',
       category: 'Hydraulique',
       description: 'Pompe centrifuge multicellulaire verticale haute performance',
@@ -28,6 +31,7 @@ export const FeaturedProductsSection: React.FC = () => {
       price: 'Sur devis'
     },
     {
+      id: 'danfoss-abqm',
       name: 'Vanne Danfoss AB-QM',
       category: 'Robinetterie',
       description: 'Vanne d\'équilibrage automatique pour circuits hydrauliques',
@@ -36,6 +40,7 @@ export const FeaturedProductsSection: React.FC = () => {
       price: 'Sur devis'
     },
     {
+      id: 'abb-acs580',
       name: 'Variateur ABB ACS580',
       category: 'Automatisme',
       description: 'Variateur de fréquence pour moteurs asynchrones triphasés',
@@ -44,6 +49,7 @@ export const FeaturedProductsSection: React.FC = () => {
       price: 'Sur devis'
     },
     {
+      id: 'parker-926169',
       name: 'Filtre Parker 926169',
       category: 'Hydraulique',
       description: 'Filtre hydraulique haute performance pour circuits industriels',
@@ -97,9 +103,12 @@ export const FeaturedProductsSection: React.FC = () => {
                   <span className="text-sm font-medium text-gray-500">
                     {product.brand}
                   </span>
-                  <button className="text-amber-600 hover:text-amber-700 font-medium text-sm transition-colors">
+                  <Link 
+                    to={`/product-detail?id=${product.id}`}
+                    className="text-amber-600 hover:text-amber-700 font-medium text-sm transition-colors cursor-pointer"
+                  >
                     En savoir plus →
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>

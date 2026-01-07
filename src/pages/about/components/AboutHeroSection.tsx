@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Button } from '../../../components/base/Button';
 
@@ -27,7 +26,7 @@ export const AboutHeroSection: React.FC = () => {
 
           {/* Main Title */}
           <h1 className="text-5xl lg:text-7xl font-black text-white leading-tight max-w-4xl mx-auto">
-            8 Ans d'Excellence Industrielle en Afrique Centrale
+            10 Ans d'Excellence Industrielle en Afrique Centrale
           </h1>
 
           {/* Description */}

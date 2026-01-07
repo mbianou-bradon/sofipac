@@ -1,19 +1,18 @@
-
-import { RouteObject } from 'react-router-dom';
 import { lazy } from 'react';
+import { RouteObject } from 'react-router-dom';
 
 const HomePage = lazy(() => import('../pages/home/page'));
 const AboutPage = lazy(() => import('../pages/about/page'));
 const AutomatismePage = lazy(() => import('../pages/automatisme/page'));
-const HydrauliquePage = lazy(() => import('../pages/hydraulique/page'));
-const PneumatiquePage = lazy(() => import('../pages/pneumatique/page'));
 const ElectricitePage = lazy(() => import('../pages/electricite/page'));
 const InstrumentationPage = lazy(() => import('../pages/instrumentation/page'));
-const CataloguePage = lazy(() => import('../pages/catalogue/page'));
-const ProduitsPage = lazy(() => import('../pages/produits/page'));
+const HydrauliquePneumatiquePage = lazy(() => import('../pages/hydraulique-pneumatique/page'));
 const RealisationsPage = lazy(() => import('../pages/realisations/page'));
+const CataloguePage = lazy(() => import('../pages/catalogue/page'));
+const ContactPage = lazy(() => import('../pages/contact/page'));
+const VentePiecesPage = lazy(() => import('../pages/vente-pieces/page'));
+const ProductDetailPage = lazy(() => import('../pages/product-detail/page'));
 const NotFoundPage = lazy(() => import('../pages/NotFound'));
-import ContactPage from '../pages/contact/page';
 
 const routes: RouteObject[] = [
   {
@@ -29,14 +28,6 @@ const routes: RouteObject[] = [
     element: <AutomatismePage />,
   },
   {
-    path: '/hydraulique',
-    element: <HydrauliquePage />,
-  },
-  {
-    path: '/pneumatique',
-    element: <PneumatiquePage />,
-  },
-  {
     path: '/electricite',
     element: <ElectricitePage />,
   },
@@ -45,20 +36,28 @@ const routes: RouteObject[] = [
     element: <InstrumentationPage />,
   },
   {
-    path: '/catalogue',
-    element: <CataloguePage />,
-  },
-  {
-    path: '/produits',
-    element: <ProduitsPage />,
+    path: '/hydraulique-pneumatique',
+    element: <HydrauliquePneumatiquePage />,
   },
   {
     path: '/realisations',
     element: <RealisationsPage />,
   },
   {
+    path: '/catalogue',
+    element: <CataloguePage />,
+  },
+  {
     path: '/contact',
     element: <ContactPage />,
+  },
+  {
+    path: '/vente-pieces',
+    element: <VentePiecesPage />,
+  },
+  {
+    path: '/product-detail',
+    element: <ProductDetailPage />,
   },
   {
     path: '*',

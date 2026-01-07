@@ -5,8 +5,8 @@ export const LocationsSection: React.FC = () => {
     {
       name: 'Siège social - Douala',
       address: 'Boulevard de la Liberté, Douala, Cameroun',
-      phone: '+237 6XX XX XX XX',
-      email: 'douala@sofipac.cm',
+      phone: '+237 690 40 42 74',
+      email: 'info@sofipacsarl.com',
       hours: 'Lun-Ven: 8h00 - 17h00',
       services: ['Vente', 'Support technique', 'Formation'],
       mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.2!2d9.7!3d4.05!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMDMnMDAuMCJOIDnCsDQyJzAwLjAiRQ!5e0!3m2!1sfr!2scm!4v1609459200000!5m2!1sfr!2scm'
@@ -14,8 +14,8 @@ export const LocationsSection: React.FC = () => {
     {
       name: 'Bureau régional - Garoua',
       address: 'Avenue Ahmadou Ahidjo, Garoua, Cameroun',
-      phone: '+237 6XX XX XX XX',
-      email: 'garoua@sofipac.cm',
+      phone: '+237 696 15 71 89',
+      email: 'sofipacsarl@gmail.com',
       hours: 'Lun-Ven: 8h00 - 17h00',
       services: ['Vente', 'Support technique'],
       mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.5!2d13.4!3d9.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMTgnMDAuMCJOIDEzwrAyNCcwMC4wIkU!5e0!3m2!1sfr!2scm!4v1609459200000!5m2!1sfr!2scm'
@@ -107,14 +107,14 @@ export const LocationsSection: React.FC = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a 
-                href="tel:+2376XXXXXXXX"
+                href="tel:+237684092277"
                 className="inline-flex items-center justify-center px-8 py-4 bg-amber-900 text-white font-bold rounded-full hover:bg-amber-800 transition-colors duration-300"
               >
                 <i className="ri-phone-line mr-3"></i>
                 Appeler maintenant
               </a>
               <a 
-                href="https://wa.me/2376XXXXXXXX"
+                href="https://wa.me/237690404274"
                 className="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-bold rounded-full hover:bg-green-700 transition-colors duration-300"
               >
                 <i className="ri-whatsapp-line mr-3"></i>

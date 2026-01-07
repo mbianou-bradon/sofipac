@@ -1,7 +1,9 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 const instrumentationProducts = [
   {
+    id: 'instr-pressure-1',
     name: "Transmetteur de Pression Smart",
     category: "PRESSION",
     brand: "Endress+Hauser",
@@ -15,6 +17,7 @@ const instrumentationProducts = [
     ]
   },
   {
+    id: 'instr-flow-1',
     name: "Débitmètre Électromagnétique",
     category: "DÉBIT",
     brand: "Krohne",
@@ -28,6 +31,7 @@ const instrumentationProducts = [
     ]
   },
   {
+    id: 'instr-gas-1',
     name: "Analyseur de Gaz Multigaz",
     category: "ANALYSE",
     brand: "Emerson",
@@ -41,6 +45,7 @@ const instrumentationProducts = [
     ]
   },
   {
+    id: 'instr-pid-1',
     name: "Régulateur PID Universel",
     category: "RÉGULATION",
     brand: "Yokogawa",
@@ -54,6 +59,7 @@ const instrumentationProducts = [
     ]
   },
   {
+    id: 'instr-temp-1',
     name: "Capteur de Température RTD",
     category: "TEMPÉRATURE",
     brand: "WIKA",
@@ -67,6 +73,7 @@ const instrumentationProducts = [
     ]
   },
   {
+    id: 'instr-scada-1',
     name: "Système SCADA Industriel",
     category: "SUPERVISION",
     brand: "Schneider Electric",
@@ -82,6 +89,12 @@ const instrumentationProducts = [
 ];
 
 export const ProductsSection: React.FC = () => {
+  const navigate = useNavigate();
+
+  const handleViewDetails = (productId: string) => {
+    navigate(`/product-detail?id=${productId}`);
+  };
+
   return (
     <section className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-8">
@@ -140,7 +153,10 @@ export const ProductsSection: React.FC = () => {
                 </ul>
                 
                 <div className="flex gap-3">
-                  <button className="flex-1 bg-amber-900 text-white font-bold py-3 px-4 rounded-lg hover:bg-amber-800 transition-colors whitespace-nowrap">
+                  <button 
+                    onClick={() => handleViewDetails(product.id)}
+                    className="flex-1 bg-amber-900 text-white font-bold py-3 px-4 rounded-lg hover:bg-amber-800 transition-colors whitespace-nowrap"
+                  >
                     <i className="ri-information-line mr-2"></i>
                     Détails
                   </button>

@@ -5,21 +5,21 @@ export const ContactInfoSection: React.FC = () => {
     {
       icon: 'ri-phone-line',
       title: 'Téléphone',
-      primary: '+237 6XX XX XX XX',
+      primary: '+237 684 09 22 77',
       secondary: 'Lun-Ven 8h-17h',
       color: 'amber'
     },
     {
       icon: 'ri-mail-line',
       title: 'Email',
-      primary: 'contact@sofipac.cm',
+      primary: 'info@sofipacsarl.com',
       secondary: 'Réponse sous 24h',
       color: 'emerald'
     },
     {
       icon: 'ri-whatsapp-line',
       title: 'WhatsApp',
-      primary: '+237 6XX XX XX XX',
+      primary: '+237 690 40 42 74',
       secondary: 'Support technique',
       color: 'green'
     },

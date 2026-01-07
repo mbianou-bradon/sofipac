@@ -81,12 +81,12 @@ export const Footer: React.FC = () => {
                   <div className="space-y-2 text-gray-300">
                     <div>
                       <p className="text-xs text-gray-400">Douala</p>
-                      <p className="text-sm">+237 233 43 35 18</p>
+                      <p className="text-sm">+237 690 40 42 74</p>
                       <p className="text-sm">+237 696 91 18 65</p>
                     </div>
                     <div>
                       <p className="text-xs text-gray-400 mt-3">Garoua</p>
-                      <p className="text-sm">+237 222 27 15 82</p>
+                      <p className="text-sm">+237 696 15 71 89</p>
                       <p className="text-sm">+237 674 48 54 52</p>
                       <p className="text-sm">+237 696 15 71 89</p>
                     </div>
