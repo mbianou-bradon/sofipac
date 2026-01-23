@@ -13,6 +13,7 @@ const ContactPage = lazy(() => import('../pages/contact/page'));
 const VentePiecesPage = lazy(() => import('../pages/vente-pieces/page'));
 const ProductDetailPage = lazy(() => import('../pages/product-detail/page'));
 const NotFoundPage = lazy(() => import('../pages/NotFound'));
+import ProduitsPage from '../pages/produits/page';
 
 const routes: RouteObject[] = [
   {
@@ -58,6 +59,10 @@ const routes: RouteObject[] = [
   {
     path: '/product-detail',
     element: <ProductDetailPage />,
+  },
+  {
+    path: '/produits',
+    element: <ProduitsPage />
   },
   {
     path: '*',

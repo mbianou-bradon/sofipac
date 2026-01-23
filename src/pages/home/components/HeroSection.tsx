@@ -24,13 +24,13 @@ export const HeroSection: React.FC = () => {
               SOFIPAC
             </h1>
             <p className="text-4xl lg:text-5xl font-light italic text-white/95 leading-snug">
-              Les technologies au service de l'Afrique
+              Distributeur et Partenaire de IFM et SOPRA
             </p>
           </div>
 
           {/* Subtitle */}
           <p className="text-lg lg:text-xl text-white/85 font-medium max-w-2xl mx-auto leading-relaxed">
-            Fournitures Industrielles &amp; Prestations Techniques | Douala - Garoua
+            Fournitures Industrielles &amp; Prestations Techniques | Douala - Garoua - Bafoussam - Yaoundé
           </p>
 
           {/* CTA Button */}

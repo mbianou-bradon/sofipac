@@ -42,6 +42,14 @@ export const PartnersSection: React.FC = () => {
     { 
       name: 'Legrand', 
       logo: 'https://readdy.ai/api/search-image?query=legrand%20logo%20electrical%20installation%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20electrical%20equipment%20manufacturer&width=180&height=180&seq=partner-legrand&orientation=squarish'
+    },
+    { 
+      name: 'IFM', 
+      logo: 'https://readdy.ai/api/search-image?query=ifm%20electronic%20logo%20industrial%20sensor%20automation%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20sensor%20technology%20manufacturer&width=180&height=180&seq=partner-ifm&orientation=squarish'
+    },
+    { 
+      name: 'SOPRA', 
+      logo: 'https://readdy.ai/api/search-image?query=sopra%20industrial%20equipment%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20industrial%20solutions%20manufacturer&width=180&height=180&seq=partner-sopra&orientation=squarish'
     }
   ];
 
@@ -60,7 +68,7 @@ export const PartnersSection: React.FC = () => {
         </div>
 
         {/* Partners Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
           {partners.map((partner, index) => (
             <div 
               key={index}
@@ -83,9 +91,9 @@ export const PartnersSection: React.FC = () => {
         {/* Additional Info */}
         <div className="mt-16 text-center">
           <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            <strong className="text-gray-900">Partenaires privilégiés des grandes industries :</strong> 
-            Olam, Movis, Bröli, Guinness, Boissons du Cameroun, SABC, Alucam et de nombreuses autres entreprises 
-            nous font confiance pour leurs projets d'automatisation et d'équipement industriel.
+            <strong className="text-gray-900">Distributeur officiel IFM et SOPRA</strong> - 
+            Nous sommes fiers d'être les partenaires privilégiés des plus grandes marques industrielles 
+            pour vous garantir des équipements de qualité supérieure et un service technique d'excellence.
           </p>
         </div>
       </div>

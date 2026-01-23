@@ -8,6 +8,7 @@ import { ExpertisesSection } from './components/ExpertisesSection';
 import { CatalogueSection } from './components/CatalogueSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import { PartnersSection } from './components/PartnersSection';
+import { ClientsSection } from './components/ClientsSection';
 import { CTASection } from './components/CTASection';
 
 const HomePage: React.FC = () => {
@@ -20,6 +21,7 @@ const HomePage: React.FC = () => {
       <CatalogueSection />
       <TestimonialsSection />
       <PartnersSection />
+      <ClientsSection />
       <CTASection />
       <Footer />
     </div>

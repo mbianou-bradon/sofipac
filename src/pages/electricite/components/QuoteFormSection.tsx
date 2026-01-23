@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 
 export const QuoteFormSection: React.FC = () => {
@@ -146,15 +145,15 @@ export const QuoteFormSection: React.FC = () => {
               <div className="space-y-3">
                 <div className="flex items-center">
                   <i className="ri-phone-line text-yellow-600 mr-3"></i>
-                  <span className="text-gray-700">+33 4 76 25 85 85</span>
+                  <span className="text-gray-700">+237 690 40 42 74</span>
                 </div>
                 <div className="flex items-center">
                   <i className="ri-mail-line text-yellow-600 mr-3"></i>
-                  <span className="text-gray-700">electricite@sofipac.fr</span>
+                  <span className="text-gray-700">info@sofipacsarl.com</span>
                 </div>
                 <div className="flex items-center">
                   <i className="ri-map-pin-line text-yellow-600 mr-3"></i>
-                  <span className="text-gray-700">Zone Industrielle de Centr'Alp, Voreppe</span>
+                  <span className="text-gray-700">1344 Boulevard Général LECLERC</span>
                 </div>
               </div>
             </div>

@@ -4,7 +4,7 @@ export const StatsSection: React.FC = () => {
   const stats = [
     {
       icon: 'ri-package-line',
-      number: '10 000+',
+      number: '15 000+',
       label: 'Commandes traitées',
       description: 'Projets industriels réalisés avec succès'
     },
@@ -22,7 +22,7 @@ export const StatsSection: React.FC = () => {
     },
     {
       icon: 'ri-team-line',
-      number: '20+',
+      number: '15+',
       label: 'Ingénieurs',
       description: 'Équipe qualifiée et expérimentée'
     }

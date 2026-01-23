@@ -22,11 +22,6 @@ export const Footer: React.FC = () => {
             {/* Branding - 30% */}
             <div className="lg:col-span-4">
               <div className="flex items-center space-x-3 mb-8">
-                <img 
-                  src="https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/b2a76f1304b6b2ce6e96cfc671166ac5.jpeg"
-                  alt="SOFIPAC Logo"
-                  className="h-16 w-auto"
-                />
                 <h3 className="text-4xl font-black text-white">SOFIPAC</h3>
               </div>
               <p className="text-gray-300 text-base leading-relaxed mb-10 max-w-80">
@@ -64,10 +59,23 @@ export const Footer: React.FC = () => {
                       </p>
                     </div>
                     <div>
-                      <p className="text-sm font-semibold text-white mb-1">Agence - Garoua</p>
+                      <p className="text-sm font-semibold text-white mb-1">Bureau Régional - Garoua</p>
                       <p className="text-sm leading-relaxed">
                         Yelwa en face de la pharmacie Jade<br />
                         Garoua, Cameroun
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold text-white mb-1">Bureau Régional - Bafoussam</p>
+                      <p className="text-sm leading-relaxed">
+                        A 150m de l'usine SABC<br />
+                        Bafoussam, Cameroun
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold text-white mb-1">Bureau Régional - Yaoundé</p>
+                      <p className="text-sm leading-relaxed">
+                        Nylon Bastos, Yaoundé
                       </p>
                     </div>
                   </div>
@@ -86,9 +94,21 @@ export const Footer: React.FC = () => {
                     </div>
                     <div>
                       <p className="text-xs text-gray-400 mt-3">Garoua</p>
-                      <p className="text-sm">+237 696 15 71 89</p>
-                      <p className="text-sm">+237 674 48 54 52</p>
-                      <p className="text-sm">+237 696 15 71 89</p>
+                      <p className="text-sm">+237 654 273 934</p>
+                      <p className="text-sm">+237 696 157 189</p>
+                      <p className="text-sm">+237 687 092 277</p>
+                    </div>
+                    <div>
+                      <p className="text-xs text-gray-400 mt-3">Yaoundé</p>
+                      <p className="text-sm">+237 654 273 934</p>
+                      <p className="text-sm">+237 696 157 189</p>
+                      <p className="text-sm">+237 687 092 277</p>
+                    </div>
+                    <div>
+                      <p className="text-xs text-gray-400 mt-3">Bafoussam</p>
+                      <p className="text-sm">+237 654 273 934</p>
+                      <p className="text-sm">+237 696 157 189</p>
+                      <p className="text-sm">+237 687 092 277</p>
                     </div>
                   </div>
                 </div>
@@ -138,10 +158,12 @@ export const Footer: React.FC = () => {
                 </a>
               ))}
               <a 
-                href="https://readdy.ai/?origin=logo"
+                href="https://alphasolutions237.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-gray-400 hover:text-white text-sm transition-colors duration-300"
               >
-                Website Builder
+                Powered by ALPHA SOLUTIONS
               </a>
             </div>
           </div>
@@ -151,5 +173,4 @@ export const Footer: React.FC = () => {
   );
 };
 
-// Ajout de l'exportation par défaut
 export default Footer;

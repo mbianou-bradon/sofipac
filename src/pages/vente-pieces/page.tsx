@@ -118,21 +118,21 @@ export default function VentePiecesPage() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-12">
-              {/* EFL */}
+              {/* IFM */}
               <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 border-2 border-blue-200 hover:shadow-xl transition-all duration-300">
                 <div className="flex items-center justify-center mb-6">
                   <div className="w-32 h-32 bg-white rounded-2xl flex items-center justify-center shadow-lg">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=EFL%20brand%20logo%20industrial%20equipment%20manufacturer%20professional%20company%20logo%20white%20background&width=300&height=300&seq=efl-logo&orientation=squarish"
-                      alt="EFL Logo"
+                      src="https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/c4028fdc25f8cc0d4175438926509dcd.png"
+                      alt="IFM Logo"
                       className="w-24 h-24 object-contain"
                     />
                   </div>
                 </div>
-                <h3 className="text-3xl font-black text-gray-900 text-center mb-4">EFL</h3>
+                <h3 className="text-3xl font-black text-gray-900 text-center mb-4">IFM</h3>
                 <p className="text-gray-700 text-center mb-6 leading-relaxed">
-                  Leader mondial en équipements industriels de haute qualité. 
-                  Solutions innovantes pour l'automatisation et le contrôle industriel.
+                  Leader mondial en capteurs et systèmes d'automatisation industrielle. 
+                  Solutions innovantes pour la détection, le contrôle et la surveillance des processus.
                 </p>
                 <div className="space-y-3">
                   <div className="flex items-center text-gray-700">
@@ -155,7 +155,7 @@ export default function VentePiecesPage() {
                 <div className="flex items-center justify-center mb-6">
                   <div className="w-32 h-32 bg-white rounded-2xl flex items-center justify-center shadow-lg">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=SOPRA%20brand%20logo%20industrial%20equipment%20manufacturer%20professional%20company%20logo%20white%20background&width=300&height=300&seq=sopra-logo&orientation=squarish"
+                      src="https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/ab42f43507c2c0d3e12cd9e8e7483db6.png"
                       alt="SOPRA Logo"
                       className="w-24 h-24 object-contain"
                     />

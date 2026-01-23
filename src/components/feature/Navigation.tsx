@@ -40,7 +40,7 @@ export const Navigation: React.FC = () => {
           <div className="flex items-center">
             <Link to="/">
               <img 
-                src="https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/b2a76f1304b6b2ce6e96cfc671166ac5.jpeg"
+                src="https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/5860326998fbca3b1e64eee7c523550f.png"
                 alt="SOFIPAC Logo"
                 className="h-12 w-auto"
               />

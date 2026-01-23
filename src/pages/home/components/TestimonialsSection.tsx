@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 
 export const TestimonialsSection: React.FC = () => {
@@ -13,18 +12,18 @@ export const TestimonialsSection: React.FC = () => {
       image: "https://readdy.ai/api/search-image?query=modern%20industrial%20electrical%20control%20room%20with%20sophisticated%20automation%20panels%20african%20technicians%20monitoring%20systems%20clean%20organized%20workspace%20professional%20environment%20advanced%20technology%20displays&width=400&height=500&seq=sofipac-client-001&orientation=portrait"
     },
     {
-      quote: "Grâce à SOFIPAC, nous avons modernisé toute notre ligne de production. Leurs solutions d'instrumentation ont considérablement amélioré notre productivité et la qualité de nos produits.",
-      author: "Marie Kouam",
-      position: "Responsable Production",
-      company: "Guinness Cameroun",
-      image: "https://readdy.ai/api/search-image?query=industrial%20production%20line%20with%20advanced%20automation%20equipment%20modern%20manufacturing%20facility%20african%20engineers%20supervising%20operations%20high-tech%20machinery%20clean%20professional%20environment&width=400&height=500&seq=sofipac-client-002&orientation=portrait"
+      quote: "La collaboration avec SOFIPAC a transformé notre processus de production à SABC Ndokotti. Leurs solutions d'instrumentation IFM et l'expertise de leur équipe ont considérablement amélioré notre efficacité opérationnelle et la qualité de nos produits.",
+      author: "François Atangana Nkoa",
+      position: "Responsable Technique",
+      company: "SABC Ndokotti",
+      image: "https://readdy.ai/api/search-image?query=professional%20african%20technical%20manager%20in%20modern%20brewery%20facility%20sophisticated%20production%20equipment%20clean%20industrial%20environment%20quality%20control%20systems%20advanced%20manufacturing%20technology&width=400&height=500&seq=sofipac-client-atangana&orientation=portrait"
     },
     {
-      quote: "Le professionnalisme de l'équipe SOFIPAC et la qualité de leurs équipements nous ont convaincus. Ils sont devenus notre partenaire privilégié pour tous nos besoins en fournitures industrielles.",
-      author: "Paul Essono",
+      quote: "SOFIPAC est un partenaire fiable et professionnel. Leur support technique et la qualité des équipements fournis nous permettent de maintenir nos standards de production élevés. Une équipe toujours à l'écoute de nos besoins spécifiques.",
+      author: "Iris Michael Dkouam Kouokezo",
       position: "Chef de Maintenance",
-      company: "Bröli Industries",
-      image: "https://readdy.ai/api/search-image?query=industrial%20maintenance%20workshop%20with%20professional%20technicians%20working%20on%20sophisticated%20machinery%20organized%20tool%20setup%20modern%20equipment%20repair%20facility%20clean%20workspace%20quality%20control&width=400&height=500&seq=sofipac-client-003&orientation=portrait"
+      company: "SABC Ndokotti",
+      image: "https://readdy.ai/api/search-image?query=professional%20african%20maintenance%20engineer%20in%20beverage%20production%20facility%20modern%20industrial%20equipment%20organized%20workspace%20technical%20expertise%20quality%20manufacturing%20environment&width=400&height=500&seq=sofipac-client-dkouam&orientation=portrait"
     }
   ];
 
