@@ -3,6 +3,15 @@ import React from 'react';
 import { Button } from '../../../components/base/Button';
 
 export const CatalogueSection: React.FC = () => {
+  const downloadCatalogue = () => {
+  const link = document.createElement('a');
+  link.href = '/catalogue-2025.pdf';
+  link.download = 'SOFIPAC-Catalogue-2025.pdf';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+};
+
   return (
     <section id="catalogue" className="py-24 bg-gradient-to-b from-amber-900 to-amber-950">
       <div className="max-w-7xl mx-auto px-8">
@@ -31,13 +40,15 @@ export const CatalogueSection: React.FC = () => {
             {/* CTA Button */}
             <div className="pt-4">
               <Button 
-                variant="secondary"
-                size="lg"
-                className="bg-white text-amber-900 hover:bg-gray-50"
-              >
-                <i className="ri-download-line mr-3 text-xl"></i>
-                Télécharger le Catalogue PDF
-              </Button>
+  variant="secondary"
+  size="lg"
+  className="bg-white text-amber-900 hover:bg-gray-50"
+  onClick={downloadCatalogue}
+>
+  <i className="ri-download-line mr-3 text-xl"></i>
+  Télécharger le Catalogue PDF
+</Button>
+
             </div>
           </div>
 
