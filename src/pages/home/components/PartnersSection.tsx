@@ -13,19 +13,19 @@ export const PartnersSection: React.FC = () => {
     },
     { 
       name: 'ABB', 
-      logo: 'https://readdy.ai/api/search-image?query=ABB%20logo%20industrial%20automation%20robotics%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20electrical%20equipment%20manufacturer&width=180&height=180&seq=partner-abb&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/2d1a1b3f1941ec88de2a46ca47b1c74a.png'
     },
     { 
       name: 'Danfoss', 
-      logo: 'https://readdy.ai/api/search-image?query=danfoss%20logo%20industrial%20cooling%20heating%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20climate%20solutions%20manufacturer&width=180&height=180&seq=partner-danfoss&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/6a246240d27682c3f49869b773e13c5a.jpeg'
     },
     { 
       name: 'Endress+Hauser', 
-      logo: 'https://readdy.ai/api/search-image?query=endress%20hauser%20logo%20industrial%20instrumentation%20measurement%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20process%20automation&width=180&height=180&seq=partner-endress&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/0d8684bce7fb9a6fc7f564a23ac281c5.png'
     },
     { 
       name: 'WIKA', 
-      logo: 'https://readdy.ai/api/search-image?query=wika%20logo%20industrial%20pressure%20measurement%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20instrumentation%20equipment&width=180&height=180&seq=partner-wika&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/73081be405ac49580f9003ecefdffc2d.jpeg'
     },
     { 
       name: 'Festo', 
@@ -33,23 +33,23 @@ export const PartnersSection: React.FC = () => {
     },
     { 
       name: 'Parker', 
-      logo: 'https://readdy.ai/api/search-image?query=parker%20hannifin%20logo%20industrial%20motion%20control%20hydraulic%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design&width=180&height=180&seq=partner-parker&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/77703a2b01eb331684c3a2c993268bcc.png'
     },
     { 
       name: 'Grundfos', 
-      logo: 'https://readdy.ai/api/search-image?query=grundfos%20logo%20industrial%20pump%20water%20technology%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20water%20solutions&width=180&height=180&seq=partner-grundfos&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/9158aff58ab5325c7ac42914dd3e00b7.png'
     },
     { 
       name: 'Legrand', 
-      logo: 'https://readdy.ai/api/search-image?query=legrand%20logo%20electrical%20installation%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20electrical%20equipment%20manufacturer&width=180&height=180&seq=partner-legrand&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/463e0c340e9b58fdfe74e6e29ad5ab26.png'
     },
     { 
       name: 'IFM', 
-      logo: 'https://readdy.ai/api/search-image?query=ifm%20electronic%20logo%20industrial%20sensor%20automation%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20sensor%20technology%20manufacturer&width=180&height=180&seq=partner-ifm&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/c4028fdc25f8cc0d4175438926509dcd.png'
     },
     { 
       name: 'SOPRA', 
-      logo: 'https://readdy.ai/api/search-image?query=sopra%20industrial%20equipment%20company%20brand%20identity%20clean%20white%20background%20professional%20corporate%20logo%20design%20industrial%20solutions%20manufacturer&width=180&height=180&seq=partner-sopra&orientation=squarish'
+      logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/ab42f43507c2c0d3e12cd9e8e7483db6.png'
     }
   ];
 

@@ -46,12 +46,12 @@ export default function VentePiecesPage() {
   const brands = [
     { name: 'Schneider Electric', logo: 'https://readdy.ai/api/search-image?query=schneider%20electric%20logo%20brand%20industrial%20automation%20white%20background&width=200&height=100&seq=brand-schneider&orientation=landscape' },
     { name: 'Siemens', logo: 'https://readdy.ai/api/search-image?query=siemens%20logo%20brand%20industrial%20automation%20white%20background&width=200&height=100&seq=brand-siemens&orientation=landscape' },
-    { name: 'ABB', logo: 'https://readdy.ai/api/search-image?query=abb%20logo%20brand%20industrial%20automation%20white%20background&width=200&height=100&seq=brand-abb&orientation=landscape' },
+    { name: 'ABB', logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/2d1a1b3f1941ec88de2a46ca47b1c74a.png' },
     { name: 'Festo', logo: 'https://readdy.ai/api/search-image?query=festo%20logo%20brand%20pneumatic%20automation%20white%20background&width=200&height=100&seq=brand-festo&orientation=landscape' },
     { name: 'SMC', logo: 'https://readdy.ai/api/search-image?query=smc%20logo%20brand%20pneumatic%20automation%20white%20background&width=200&height=100&seq=brand-smc&orientation=landscape' },
     { name: 'Parker', logo: 'https://readdy.ai/api/search-image?query=parker%20hannifin%20logo%20brand%20hydraulic%20automation%20white%20background&width=200&height=100&seq=brand-parker&orientation=landscape' },
-    { name: 'Endress+Hauser', logo: 'https://readdy.ai/api/search-image?query=endress%20hauser%20logo%20brand%20instrumentation%20measurement%20white%20background&width=200&height=100&seq=brand-endress&orientation=landscape' },
-    { name: 'WIKA', logo: 'https://readdy.ai/api/search-image?query=wika%20logo%20brand%20pressure%20measurement%20instrumentation%20white%20background&width=200&height=100&seq=brand-wika&orientation=landscape' }
+    { name: 'Endress+Hauser', logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/0d8684bce7fb9a6fc7f564a23ac281c5.png' },
+    { name: 'WIKA', logo: 'https://static.readdy.ai/image/dfcab6d8a996275ea038131e02fb9f3a/9158aff58ab5325c7ac42914dd3e00b7.png' }
   ];
 
   return (
