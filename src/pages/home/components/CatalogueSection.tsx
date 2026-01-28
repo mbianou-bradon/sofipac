@@ -4,13 +4,13 @@ import { Button } from '../../../components/base/Button';
 
 export const CatalogueSection: React.FC = () => {
   const downloadCatalogue = () => {
-  const link = document.createElement('a');
-  link.href = '/catalogue-2025.pdf';
-  link.download = 'SOFIPAC-Catalogue-2025.pdf';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-};
+    const link = document.createElement('a');
+    link.href = '/catalogue-2025.pdf';
+    link.download = 'SOFIPAC-Catalogue-2025.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 
   return (
     <section id="catalogue" className="py-24 bg-gradient-to-b from-amber-900 to-amber-950">
@@ -32,22 +32,22 @@ export const CatalogueSection: React.FC = () => {
 
             {/* Description */}
             <p className="text-lg text-stone-200 leading-relaxed max-w-lg">
-              Notre catalogue 2025 regroupe l'ensemble de nos produits industriels : 
-              automatisme, électricité, instrumentation, hydraulique, pneumatique et bien plus encore. 
+              Notre catalogue 2025 regroupe l'ensemble de nos produits industriels :
+              automatisme, électricité, instrumentation, hydraulique, pneumatique et bien plus encore.
               Des solutions techniques adaptées à vos besoins spécifiques.
             </p>
 
             {/* CTA Button */}
             <div className="pt-4">
-              <Button 
-  variant="secondary"
-  size="lg"
-  className="bg-white text-amber-900 hover:bg-gray-50"
-  onClick={downloadCatalogue}
->
-  <i className="ri-download-line mr-3 text-xl"></i>
-  Télécharger le Catalogue PDF
-</Button>
+              <Button
+                variant="secondary"
+                size="lg"
+                className="bg-white text-amber-900 hover:bg-gray-50"
+                onClick={downloadCatalogue}
+              >
+                <i className="ri-download-line mr-3 text-xl"></i>
+                Télécharger le Catalogue PDF
+              </Button>
 
             </div>
           </div>

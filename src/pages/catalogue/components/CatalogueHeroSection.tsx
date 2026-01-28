@@ -1,8 +1,17 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
 
 export const CatalogueHeroSection: React.FC = () => {
+
+  const downloadCatalogue = () => {
+    const link = document.createElement('a');
+    link.href = '/catalogue-2025.pdf';
+    link.download = 'SOFIPAC-Catalogue-2025.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <section className="pt-32 pb-20 bg-gradient-to-br from-amber-50 to-orange-50 relative overflow-hidden">
       {/* Background decoration */}
@@ -10,17 +19,20 @@ export const CatalogueHeroSection: React.FC = () => {
         <div className="absolute top-20 left-10 w-32 h-32 bg-amber-900 rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 right-10 w-40 h-40 bg-orange-600 rounded-full blur-3xl"></div>
       </div>
-      
+
       <div className="max-w-7xl mx-auto px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
           {/* Content */}
           <div>
             <div className="text-sm font-bold uppercase tracking-widest text-amber-600 mb-4">
               CATALOGUE PRODUITS
             </div>
+
             <h1 className="text-5xl font-black text-gray-900 leading-tight mb-6">
               Plus de 100 000 Références Industrielles
             </h1>
+
             <p className="text-xl text-gray-600 leading-relaxed mb-8">
               Découvrez notre catalogue complet de produits industriels : automatisme, 
               électricité, instrumentation, hydraulique, pneumatique et robinetterie. 
@@ -28,14 +40,18 @@ export const CatalogueHeroSection: React.FC = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link 
+              <Link
                 to="/produits"
                 className="inline-flex items-center bg-amber-900 text-white font-bold px-8 py-4 rounded-full hover:bg-amber-800 transition-colors duration-300 whitespace-nowrap"
               >
                 <i className="ri-grid-line mr-2 text-lg"></i>
                 Voir tous nos produits
               </Link>
-              <button className="inline-flex items-center border-2 border-amber-900 text-amber-900 font-bold px-8 py-4 rounded-full hover:bg-amber-900 hover:text-white transition-all duration-300 whitespace-nowrap">
+
+              <button
+                onClick={downloadCatalogue}
+                className="inline-flex items-center border-2 border-amber-900 text-amber-900 font-bold px-8 py-4 rounded-full hover:bg-amber-900 hover:text-white transition-all duration-300 whitespace-nowrap"
+              >
                 <i className="ri-download-line mr-2 text-lg"></i>
                 Télécharger le catalogue
               </button>
@@ -67,7 +83,7 @@ export const CatalogueHeroSection: React.FC = () => {
                 className="w-full h-full object-cover object-center"
               />
             </div>
-            
+
             {/* Floating elements */}
             <div className="absolute -top-6 -right-6 bg-white rounded-2xl p-4 shadow-xl">
               <div className="flex items-center gap-3">
@@ -93,6 +109,7 @@ export const CatalogueHeroSection: React.FC = () => {
               </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>
